@@ -1,1 +1,242 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#7a251f">
+<meta name="description" content="बेटी धन वर्षा — धर्म, ज्ञान, सेवा और बेटियों का सुरक्षित भविष्य।">
+<title>बेटी धन वर्षा | धर्म, ज्ञान, सेवा</title>
+<style>
+:root{--maroon:#76251f;--maroon2:#4b1718;--saffron:#e87922;--gold:#d9a441;--cream:#fff8eb;--paper:#fffdf8;--ink:#382b25;--muted:#7d6d62;--line:#efdfc9;--green:#47734c;--shadow:0 8px 28px rgba(83,39,20,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f6efe5;color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans Devanagari","Mangal",sans-serif;line-height:1.55}
+button,input,select,textarea{font:inherit}button,a{touch-action:manipulation}a{color:inherit}.app{max-width:520px;min-height:100vh;margin:auto;background:var(--cream);position:relative;box-shadow:0 0 40px #3b1b1015;padding-bottom:84px}
+.top{background:linear-gradient(120deg,var(--maroon2),var(--maroon));color:#fff;padding:calc(10px + env(safe-area-inset-top)) 16px 13px;position:sticky;top:0;z-index:20;box-shadow:0 4px 14px #38100f25}
+.brandrow{display:flex;align-items:center;gap:11px}.logo{width:44px;height:44px;border-radius:50%;background:linear-gradient(145deg,#fff4cf,#eab44b);display:grid;place-items:center;color:var(--maroon);font-size:23px;border:2px solid #ffe9a9;flex:none}.brand{font-weight:850;font-size:19px;line-height:1.2}.tagline{font-size:11px;color:#ffe6c5}.topright{margin-left:auto;border:1px solid #ffffff55;background:#ffffff16;color:white;border-radius:20px;padding:7px 10px;font-size:12px}
+main{padding:14px 14px 22px}.page{display:none;animation:fade .2s ease}.page.active{display:block}@keyframes fade{from{opacity:.5;transform:translateY(4px)}to{opacity:1;transform:none}}
+.hero{background:linear-gradient(135deg,#76251f,#a94c2c 60%,#d58a38);color:white;padding:22px 19px;border-radius:22px;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.hero:after{content:"ॐ";position:absolute;right:10px;top:-28px;font-size:130px;color:#ffffff12}.eyebrow{font-size:12px;color:#ffe8b6;font-weight:700;letter-spacing:.3px}.hero h1{font-size:25px;line-height:1.25;margin:7px 0}.hero p{font-size:13px;color:#fff1dc;margin:0 0 15px;max-width:290px}
+.btn{border:0;border-radius:12px;padding:10px 14px;background:var(--maroon);color:white;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;font-size:13px}.btn.gold{background:#f4c66b;color:#54201b}.btn.light{background:#fff;color:var(--maroon);border:1px solid var(--line)}.btn.outline{background:transparent;border:1px solid var(--maroon);color:var(--maroon)}.btn.small{padding:7px 10px;font-size:12px}.btn:active{transform:scale(.98)}
+.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:8px;margin:21px 2px 10px}.sectionhead h2{font-size:17px;margin:0;color:var(--maroon)}.sectionhead small{color:var(--muted);font-size:11px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:13px;box-shadow:0 4px 15px #66301608;min-width:0}
+.card h3{margin:4px 0 3px;font-size:14px;color:var(--maroon)}.card p{margin:0;color:var(--muted);font-size:12px}.icon{font-size:24px;line-height:1.25}.tile{cursor:pointer;text-align:left;width:100%;color:inherit}.tile:active{background:#fff1d8}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:13px}.quick button{border:1px solid #f0dfc9;background:#fffaf1;border-radius:13px;padding:10px 3px;color:var(--maroon);font-size:11px;font-weight:700}.quick b{display:block;font-size:22px;margin-bottom:2px}
+.panchang{background:#fff;border:1px solid var(--line);border-radius:17px;padding:14px}.panchangtop{display:flex;justify-content:space-between;align-items:center;gap:8px}.datebig{font-size:21px;color:var(--maroon);font-weight:850}.muted{color:var(--muted);font-size:12px}.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:12px}.fact{background:#fff8ec;border-radius:11px;padding:9px}.fact span{display:block;color:var(--muted);font-size:11px}.fact b{font-size:13px}
+.notice{background:#fff3d9;border:1px solid #f1d8a5;padding:11px 12px;border-radius:12px;font-size:12px;color:#65451c;margin-top:12px}
+.bottom{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(520px,100%);background:#fffdf9;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding:7px 4px calc(7px + env(safe-area-inset-bottom));z-index:30}
+.navbtn{border:0;background:none;color:#8b796d;font-size:10px;padding:4px 0;display:grid;justify-items:center;gap:2px;cursor:pointer}.navbtn span{font-size:20px}.navbtn.active{color:var(--maroon);font-weight:850}
+input,select,textarea{width:100%;border:1px solid #e6d5c3;border-radius:11px;background:white;padding:10px;color:var(--ink);outline:none}input:focus,select:focus,textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px #d9a44120}label{display:block;font-size:12px;font-weight:700;color:#63483a;margin:10px 0 5px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.formgrid .full{grid-column:1/-1}
+.chips{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}.chip{border:1px solid var(--line);border-radius:99px;padding:7px 11px;background:white;color:var(--maroon);font-size:12px;cursor:pointer}.chip.active{background:var(--maroon);color:white}
+.listitem{display:flex;gap:11px;align-items:center;border-bottom:1px solid #f1e5d7;padding:11px 0}.listitem:last-child{border:0}.listitem .icon{width:34px;text-align:center}.listitem .grow{flex:1;min-width:0}.listitem b{font-size:13px}.listitem p{font-size:11px;color:var(--muted);margin:1px 0}
+.templeimg{height:95px;border-radius:12px;background:linear-gradient(135deg,#f6d99e,#b85b32);display:grid;place-items:center;font-size:38px;margin-bottom:9px}
+.bar{height:8px;background:#f0e4d4;border-radius:20px;overflow:hidden;margin:8px 0}.bar i{display:block;height:100%;background:linear-gradient(90deg,#d88a27,#6e9a56);border-radius:20px}
+.video{background:linear-gradient(135deg,#4b1718,#9b3b2b);color:white;border-radius:16px;padding:17px;text-align:center}.video .play{font-size:35px}.video p{color:#ffe8d4;font-size:12px}
+hr{border:0;border-top:1px solid var(--line);margin:14px 0}.empty{padding:18px;text-align:center;color:var(--muted);font-size:13px}.hidden{display:none!important}
+footer{text-align:center;color:#907b6c;font-size:11px;padding:12px}
+#toast{position:fixed;bottom:88px;left:50%;transform:translateX(-50%);background:#38201b;color:#fff;padding:10px 15px;border-radius:99px;font-size:12px;z-index:60;display:none;max-width:90%;box-shadow:var(--shadow)}
+@media(min-width:520px){body{padding:18px 0}.app{border-radius:25px;overflow:hidden;min-height:calc(100vh - 36px)}.bottom{bottom:18px;border-radius:0 0 25px 25px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top">
+ <div class="brandrow">
+  <div class="logo">🌸</div>
+  <div><div class="brand">बेटी धन वर्षा</div><div class="tagline">धर्म, ज्ञान, सेवा और बेटियों का सुरक्षित भविष्य</div></div>
+  <button class="topright" onclick="showPage('profile')">👤 मेरा खाता</button>
+ </div>
+</header>
+<main>
+<section class="page active" id="home">
+ <div class="hero">
+  <div class="eyebrow">🙏 शुभ दिन • शुभ विचार</div>
+  <h1>भक्ति, संस्कार और सेवा<br>का एक सुंदर संगम</h1>
+  <p>सनातन संस्कृति से जुड़ें और बेटियों के उज्ज्वल भविष्य के लिए साथ आएँ।</p>
+  <button class="btn gold" onclick="showPage('panchang')">आज का पंचांग देखें →</button>
+ </div>
+ <div class="quick">
+  <button onclick="showPage('panchang')"><b>🗓️</b>पंचांग</button>
+  <button onclick="showPage('rashifal')"><b>♈</b>राशिफल</button>
+  <button onclick="showPage('kundli')"><b>🔯</b>कुंडली</button>
+  <button onclick="showPage('temples')"><b>🛕</b>मंदिर</button>
+ </div>
+ <div class="sectionhead"><h2>आज का पंचांग</h2><small id="todayLabel"></small></div>
+ <div class="panchang">
+  <div class="panchangtop"><div><div class="datebig" id="homeDate"></div><div class="muted">हिंदू पंचांग • स्थानीय समय के अनुसार</div></div><span class="icon">🌞</span></div>
+  <div class="facts">
+   <div class="fact"><span>तिथि</span><b>पंचांग सेवा से जानकारी आवश्यक</b></div>
+   <div class="fact"><span>नक्षत्र</span><b>लाइव गणना उपलब्ध होने पर</b></div>
+   <div class="fact"><span>सूर्योदय</span><b>स्थान के अनुसार बदलता है</b></div>
+   <div class="fact"><span>राहुकाल</span><b>स्थान व दिन के अनुसार बदलता है</b></div>
+  </div>
+  <div class="notice">ℹ️ सटीक तिथि, नक्षत्र, राहुकाल और मुहूर्त के लिए विश्वसनीय पंचांग API तथा स्थान अनुमति जोड़ना आवश्यक है।</div>
+ </div>
+ <div class="sectionhead"><h2>ऐप की मुख्य सेवाएँ</h2><small>सेवा चुनें</small></div>
+ <div class="grid">
+  <button class="card tile" onclick="showPage('library')"><div class="icon">📿</div><h3>धार्मिक पुस्तकालय</h3><p>गीता, चालीसा, आरती और व्रत कथा</p></button>
+  <button class="card tile" onclick="showPage('palm')"><div class="icon">🖐️</div><h3>हस्तरेखा परिचय</h3><p>हस्तरेखा की पारंपरिक जानकारी</p></button>
+  <button class="card tile" onclick="showPage('donate')"><div class="icon">🙏</div><h3>पूजा एवं दान</h3><p>सेवा और धार्मिक सहयोग</p></button>
+  <button class="card tile" onclick="showPage('betis')"><div class="icon">👧</div><h3>बेटियों का भविष्य</h3><p>बचत और सरकारी योजनाएँ</p></button>
+ </div>
+ <div class="sectionhead"><h2>भक्ति वीडियो</h2><small>YouTube</small></div>
+ <div class="video"><div class="play">▶️</div><b>बेटी धन वर्षा – भक्ति संसार</b><p>शिव भजन • माता रानी • हनुमान भक्ति • दैनिक वीडियो</p><a class="btn gold" href="https://www.youtube.com/@betidhanvarsha" target="_blank" rel="noopener">YouTube चैनल खोलें</a></div>
+ <div class="sectionhead"><h2>सेवा का संकल्प</h2></div>
+ <div class="card"><div class="icon">💛</div><h3>बेटियों की शिक्षा और जरूरतमंदों की सहायता</h3><p>सत्यापित सामाजिक संस्थाओं और लाभार्थियों के माध्यम से पारदर्शी सहायता का संकल्प।</p><button class="btn small" style="margin-top:10px" onclick="showPage('welfare')">सेवा अभियान देखें</button></div>
+</section>
 
+<section class="page" id="panchang">
+ <h2>🗓️ हिंदी पंचांग एवं कैलेंडर</h2><p class="muted">तारीख चुनें और उपलब्ध पंचांग विवरण देखें।</p>
+ <div class="card"><label>तारीख चुनें</label><input type="date" id="pDate"><div class="notice" id="pDateText">चुनी गई तारीख का कैलेंडर विवरण यहाँ दिखेगा।</div>
+ <div class="facts">
+  <div class="fact"><span>विक्रम संवत</span><b>पंचांग गणना/API आवश्यक</b></div><div class="fact"><span>मास एवं पक्ष</span><b>लाइव डेटा आवश्यक</b></div>
+  <div class="fact"><span>तिथि एवं नक्षत्र</span><b>लाइव डेटा आवश्यक</b></div><div class="fact"><span>योग एवं करण</span><b>लाइव डेटा आवश्यक</b></div>
+  <div class="fact"><span>सूर्योदय / सूर्यास्त</span><b>स्थान आधारित गणना</b></div><div class="fact"><span>राहुकाल / चौघड़िया</span><b>स्थान आधारित गणना</b></div>
+ </div></div>
+ <div class="sectionhead"><h2>मुहूर्त सेवाएँ</h2></div>
+ <div class="grid">
+  <div class="card"><div class="icon">💍</div><h3>विवाह मुहूर्त</h3><p>तिथि, स्थान और पंचांग के अनुसार जाँच आवश्यक।</p></div>
+  <div class="card"><div class="icon">🏡</div><h3>गृह प्रवेश</h3><p>स्थानीय पंचांग से शुभ समय की पुष्टि करें।</p></div>
+  <div class="card"><div class="icon">🚗</div><h3>वाहन खरीद</h3><p>तारीख के अनुसार मुहूर्त विवरण।</p></div>
+  <div class="card"><div class="icon">🎉</div><h3>व्रत एवं त्योहार</h3><p>त्योहार कैलेंडर जोड़ने पर अद्यतन सूची।</p></div>
+ </div>
+ <div class="notice">यह डेमो लाइव ज्योतिषीय गणना नहीं करता। सटीक मुहूर्त के लिए प्रमाणित पंचांग डेटा जोड़ा जाना चाहिए।</div>
+</section>
+
+<section class="page" id="rashifal">
+ <h2>♈ दैनिक राशिफल</h2><p class="muted">अपनी राशि चुनें और पारंपरिक सामान्य संदेश पढ़ें।</p>
+ <div class="chips" id="zodiacChips"></div><div class="card" id="zodiacInfo"><div class="icon">♈</div><h3>मेष राशि</h3><p>राशि चुनने पर सामान्य पारंपरिक संदेश दिखाई देगा।</p></div>
+ <div class="sectionhead"><h2>राशिफल अवधि</h2></div>
+ <div class="chips" id="periodChips"><button class="chip active" data-period="दैनिक">दैनिक</button><button class="chip" data-period="साप्ताहिक">साप्ताहिक</button><button class="chip" data-period="मासिक">मासिक</button><button class="chip" data-period="वार्षिक">वार्षिक</button></div>
+ <div class="notice">ज्योतिष पारंपरिक/मनोरंजन उद्देश्य की जानकारी है। इसे निश्चित भविष्यवाणी, चिकित्सा, कानूनी या वित्तीय सलाह न मानें।</div>
+</section>
+
+<section class="page" id="kundli">
+ <h2>🔯 वैदिक ज्योतिष एवं कुंडली</h2><p class="muted">जन्म विवरण सुरक्षित रूप से भरें। यह फॉर्म अभी केवल डेमो है।</p>
+ <div class="card"><div class="formgrid">
+  <div class="full"><label>पूरा नाम</label><input id="kName" placeholder="अपना नाम लिखें"></div>
+  <div><label>जन्म तारीख</label><input type="date" id="kDob"></div><div><label>जन्म समय</label><input type="time" id="kTime"></div>
+  <div class="full"><label>जन्म स्थान</label><input id="kPlace" placeholder="शहर, राज्य"></div>
+ </div><button class="btn" style="margin-top:14px" onclick="demoKundli()">जन्म विवरण जमा करें</button><div id="kundliResult"></div></div>
+ <div class="grid" style="margin-top:12px">
+  <div class="card"><div class="icon">💞</div><h3>कुंडली मिलान</h3><p>गुण मिलान हेतु दोनों के जन्म विवरण आवश्यक।</p></div>
+  <div class="card"><div class="icon">🔥</div><h3>मांगलिक दोष</h3><p>पारंपरिक ज्योतिषीय अवधारणा की जानकारी।</p></div>
+  <div class="card"><div class="icon">🪐</div><h3>ग्रह दशा</h3><p>ग्रह स्थिति और दशा गणना हेतु ज्योतिष इंजन आवश्यक।</p></div>
+  <div class="card"><div class="icon">📜</div><h3>व्यक्तिगत रिपोर्ट</h3><p>प्रमाणित गणना सेवा जोड़ने पर रिपोर्ट।</p></div>
+ </div>
+ <div class="notice">जन्म विवरण संवेदनशील निजी जानकारी है। वास्तविक ऐप में एन्क्रिप्शन, सहमति और सुरक्षित सर्वर आवश्यक हैं।</div>
+</section>
+
+<section class="page" id="palm">
+ <h2>🖐️ हस्तरेखा परिचय</h2><p class="muted">हथेली की फोटो चुनें। यह पेज केवल स्थानीय फोटो पूर्वावलोकन और शैक्षिक जानकारी देता है।</p>
+ <div class="card"><label>हथेली की साफ फोटो चुनें</label><input type="file" id="palmFile" accept="image/*" capture="environment"><img id="palmPreview" class="hidden" alt="हथेली का पूर्वावलोकन" style="width:100%;max-height:260px;object-fit:contain;margin-top:12px;border-radius:12px"><div class="notice">फोटो इस डेमो में किसी सर्वर पर अपलोड नहीं होती। AI विश्लेषण अभी कनेक्ट नहीं है।</div></div>
+ <div class="sectionhead"><h2>हस्तरेखा के पारंपरिक नाम</h2></div>
+ <div class="card" id="lines">
+  <div class="listitem"><span class="icon">❤️</span><div class="grow"><b>हृदय रेखा</b><p>हथेली की ऊपरी प्रमुख रेखा के रूप में वर्णित।</p></div></div>
+  <div class="listitem"><span class="icon">🧠</span><div class="grow"><b>मस्तिष्क रेखा</b><p>हस्तरेखा परंपरा में विचार से जोड़ी जाती है।</p></div></div>
+  <div class="listitem"><span class="icon">🌿</span><div class="grow"><b>जीवन रेखा</b><p>अंगूठे के आधार के आसपास घुमावदार रेखा।</p></div></div>
+  <div class="listitem"><span class="icon">⭐</span><div class="grow"><b>भाग्य रेखा</b><p>हथेली के मध्य में ऊपर की ओर जाती रेखा के रूप में बताई जाती है।</p></div></div>
+  <div class="listitem"><span class="icon">💰</span><div class="grow"><b>धन रेखा</b><p>कुछ हस्तरेखा परंपराओं में प्रयुक्त नाम।</p></div></div>
+  <div class="listitem"><span class="icon">💍</span><div class="grow"><b>विवाह रेखा</b><p>कनिष्ठा उंगली के नीचे किनारे की छोटी रेखाएँ।</p></div></div>
+ </div>
+ <div class="notice">हस्तरेखा विज्ञान द्वारा भविष्य बताने का वैज्ञानिक प्रमाण नहीं है। इसे मनोरंजन और सांस्कृतिक परंपरा के रूप में ही देखें।</div>
+</section>
+
+<section class="page" id="library">
+ <h2>📚 धार्मिक पुस्तकालय</h2><p class="muted">पाठ, श्रवण और खोज के लिए धार्मिक संग्रह।</p>
+ <input id="bookSearch" placeholder="पुस्तक या पाठ खोजें…" oninput="filterBooks()">
+ <div class="chips"><button class="chip active" onclick="filterCategory('सभी',this)">सभी</button><button class="chip" onclick="filterCategory('चालीसा',this)">चालीसा</button><button class="chip" onclick="filterCategory('कथा',this)">कथा</button><button class="chip" onclick="filterCategory('स्तोत्र',this)">स्तोत्र</button></div>
+ <div class="card" id="bookList"></div>
+ <div class="notice">धार्मिक ग्रंथों के पाठ और ऑडियो के लिए अधिकृत/सार्वजनिक-डोमेन सामग्री ही जोड़ी जाएगी। अभी यह पुस्तक सूची डेमो है।</div>
+</section>
+
+<section class="page" id="temples">
+ <h2>🛕 भारत के तीर्थ एवं मंदिर</h2><p class="muted">प्रसिद्ध तीर्थस्थलों की प्रारंभिक सूची। यात्रा से पहले आधिकारिक जानकारी जाँचें।</p>
+ <input id="templeSearch" placeholder="मंदिर या शहर खोजें…" oninput="filterTemples()">
+ <div class="grid" id="templeGrid" style="margin-top:12px"></div>
+ <div class="notice">दर्शन समय, बुकिंग और आधिकारिक लिंक मंदिर प्रबंधन से सत्यापित करके ही प्रकाशित किए जाने चाहिए।</div>
+</section>
+
+<section class="page" id="donate">
+ <h2>🙏 पूजा, चढ़ावा एवं दान</h2><p class="muted">केवल सत्यापित मंदिरों और अधिकृत संस्थाओं को ही दान करें।</p>
+ <div class="grid">
+  <div class="card"><div class="icon">🔱</div><h3>रुद्राभिषेक</h3><p>मंदिर/आयोजक से सत्यापन के बाद बुकिंग।</p></div>
+  <div class="card"><div class="icon">📿</div><h3>महामृत्युंजय जाप</h3><p>अधिकृत पूजा सेवा का विवरण।</p></div>
+  <div class="card"><div class="icon">🐄</div><h3>गौ सेवा</h3><p>सत्यापित गौशाला के माध्यम से।</p></div>
+  <div class="card"><div class="icon">🍚</div><h3>अन्नदान</h3><p>भोजन सेवा और वितरण की जानकारी।</p></div>
+  <div class="card"><div class="icon">🪔</div><h3>दीपदान</h3><p>मंदिर में अधिकृत व्यवस्था के अनुसार।</p></div>
+  <div class="card"><div class="icon">🙏</div><h3>मंदिर दान</h3><p>मंदिर की आधिकारिक वेबसाइट से ही भुगतान।</p></div>
+ </div>
+ <div class="card" style="margin-top:12px"><h3>दान में रुचि दर्ज करें</h3><label>सेवा चुनें</label><select id="donationType"><option>मंदिर दान</option><option>गौ सेवा</option><option>अन्नदान</option><option>बेटियों की शिक्षा</option><option>चिकित्सा सहायता</option></select><label>राशि (₹)</label><input type="number" min="1" id="donationAmount" placeholder="उदाहरण: 101"><label>मोबाइल/ईमेल (वैकल्पिक)</label><input id="donationContact" placeholder="संपर्क विवरण"><button class="btn" style="margin-top:12px" onclick="donationInterest()">रुचि दर्ज करें</button><p class="muted" id="donationMsg"></p></div>
+ <div class="notice">⚠️ यह डेमो किसी प्रकार का भुगतान नहीं लेता। पेमेंट गेटवे, KYC, रसीद और दान इतिहास के लिए अनुपालन सहित सुरक्षित बैकएंड जरूरी है।</div>
+</section>
+
+<section class="page" id="welfare">
+ <h2>💛 सामाजिक सेवा एवं सहायता</h2><p class="muted">पारदर्शी सहायता के लिए सत्यापन, सहमति और प्रगति रिपोर्ट जरूरी हैं।</p>
+ <div class="grid">
+  <div class="card"><div class="icon">👧</div><h3>बेटियों की शिक्षा</h3><p>शिक्षा सामग्री और फीस सहायता।</p></div>
+  <div class="card"><div class="icon">🏥</div><h3>चिकित्सा सहायता</h3><p>सत्यापित इलाज संबंधी जरूरतें।</p></div>
+  <div class="card"><div class="icon">🍲</div><h3>भोजन एवं वस्त्र</h3><p>जरूरतमंद परिवारों तक सहायता।</p></div>
+  <div class="card"><div class="icon">🤝</div><h3>विशेष सहायता</h3><p>दिव्यांगजन और बेसहारा बच्चों के लिए।</p></div>
+ </div>
+ <div class="card" style="margin-top:12px"><h3>सहायता अभियान कैसे प्रकाशित होगा?</h3><div class="listitem"><span>1.</span><div class="grow"><b>लाभार्थी की पहचान सत्यापित</b><p>पहचान दस्तावेज सार्वजनिक किए बिना सुरक्षित जाँच।</p></div></div><div class="listitem"><span>2.</span><div class="grow"><b>सहमति और दस्तावेज</b><p>फोटो/कहानी प्रकाशित करने की स्पष्ट अनुमति।</p></div></div><div class="listitem"><span>3.</span><div class="grow"><b>दान और खर्च का हिसाब</b><p>राशि, उपयोग और प्रगति रिपोर्ट।</p></div></div></div>
+ <div class="notice">बच्चों और मरीजों की निजी जानकारी, फोटो, मेडिकल रिकॉर्ड या पहचान सार्वजनिक न करें। इस डेमो में कोई वास्तविक लाभार्थी सूची या भुगतान उपलब्ध नहीं है।</div>
+</section>
+
+<section class="page" id="betis">
+ <h2>👧 बेटियों का सुरक्षित भविष्य</h2><p class="muted">बचत, शिक्षा और बीमा की जानकारी — आधिकारिक स्रोतों से पुष्टि करें।</p>
+ <div class="card"><div class="icon">🌸</div><h3>सुकन्या समृद्धि योजना</h3><p>पात्र बालिकाओं के लिए भारत सरकार की बचत योजना। ब्याज दर और नियम समय-समय पर बदल सकते हैं।</p><a class="btn small" style="margin-top:10px" href="https://www.nsiindia.gov.in/" target="_blank" rel="noopener">राष्ट्रीय बचत संस्थान</a></div>
+ <div class="card" style="margin-top:10px"><div class="icon">🛡️</div><h3>LIC और जीवन बीमा जानकारी</h3><p>पॉलिसी, पात्रता, प्रीमियम और शर्तों के लिए LIC की आधिकारिक वेबसाइट देखें।</p><a class="btn small" style="margin-top:10px" href="https://licindia.in/" target="_blank" rel="noopener">LIC आधिकारिक वेबसाइट</a></div>
+ <div class="sectionhead"><h2>बचत कैलकुलेटर</h2></div>
+ <div class="card"><label>हर महीने बचत (₹)</label><input type="number" id="monthlySave" value="1000" min="0"><label>कितने साल तक?</label><input type="number" id="saveYears" value="10" min="1" max="100"><button class="btn" style="margin-top:12px" onclick="calcSaving()">कुल जमा राशि निकालें</button><div class="notice" id="savingResult">अनुमानित जमा राशि यहाँ दिखेगी। यह ब्याज रहित साधारण गणना है।</div></div>
+ <div class="notice">हम LIC या किसी बीमा कंपनी के आधिकारिक प्रतिनिधि नहीं हैं। यह सामान्य जानकारी है, निवेश/बीमा सलाह नहीं। पॉलिसी खरीदने से पहले अधिकृत सलाहकार और आधिकारिक दस्तावेज जाँचें।</div>
+</section>
+
+<section class="page" id="youtube">
+ <h2>▶️ बेटी धन वर्षा YouTube</h2>
+ <div class="hero" style="margin-top:12px;text-align:center"><div style="font-size:42px">🌺</div><h1 style="font-size:23px">बेटी धन वर्षा</h1><p style="margin:0 auto 14px">भक्ति भजन • शिव भक्ति • माता रानी • दैनिक आध्यात्मिक वीडियो</p><a class="btn gold" href="https://www.youtube.com/@betidhanvarsha" target="_blank" rel="noopener">चैनल खोलें / Subscribe</a></div>
+ <div class="sectionhead"><h2>वीडियो श्रेणियाँ</h2></div><div class="grid">
+  <div class="card"><div class="icon">🔱</div><h3>शिव भक्ति</h3><p>भोलेनाथ के भजन।</p></div><div class="card"><div class="icon">🚩</div><h3>हनुमान भक्ति</h3><p>हनुमान चालीसा और भजन।</p></div><div class="card"><div class="icon">🪔</div><h3>शनि देव भक्ति</h3><p>आरती और भक्ति गीत।</p></div><div class="card"><div class="icon">📅</div><h3>दैनिक पंचांग</h3><p>पंचांग और त्योहार वीडियो।</p></div><div class="card"><div class="icon">🎬</div><h3>भक्ति Shorts</h3><p>छोटी भक्तिमय प्रस्तुतियाँ।</p></div><div class="card"><div class="icon">🎤</div><h3>लाइव भजन</h3><p>लाइव/किर्तन लिंक उपलब्ध होने पर।</p></div>
+ </div><div class="notice">यह पेज आधिकारिक YouTube लिंक खोलता है। वीडियो सूची/लाइव स्ट्रीम को स्वतः दिखाने के लिए YouTube API और अधिकृत API key की जरूरत होगी।</div>
+</section>
+
+<section class="page" id="profile">
+ <h2>👤 मेरा खाता</h2><p class="muted">प्रोफाइल और ऐप सेटिंग।</p>
+ <div class="card"><div class="icon">🌸</div><h3>बेटी धन वर्षा उपयोगकर्ता</h3><p>अतिथि मोड • डेमो संस्करण</p><hr><label>आपका नाम</label><input id="profileName" placeholder="अपना नाम"><label>मोबाइल नंबर</label><input id="profilePhone" type="tel" placeholder="10 अंकों का मोबाइल नंबर"><button class="btn" style="margin-top:12px" onclick="toast('यह डेमो है। OTP लॉगिन अभी कनेक्ट नहीं है।')">OTP से लॉगिन</button></div>
+ <div class="sectionhead"><h2>आपकी सेवाएँ</h2></div><div class="card"><div class="listitem"><span class="icon">🔯</span><div class="grow"><b>मेरी कुंडली</b><p>लॉगिन और सुरक्षित डेटाबेस के बाद।</p></div></div><div class="listitem"><span class="icon">📖</span><div class="grow"><b>बुकमार्क</b><p>सहेजे गए लेख और पाठ।</p></div></div><div class="listitem"><span class="icon">🧾</span><div class="grow"><b>दान रसीद एवं इतिहास</b><p>भुगतान सेवा जुड़ने के बाद।</p></div></div></div>
+ <div class="sectionhead"><h2>एडमिन पैनल</h2></div><div class="card"><p>सामग्री, मंदिर, दान और लाभार्थी सत्यापन के लिए अलग सुरक्षित एडमिन लॉगिन आवश्यक है।</p><button class="btn outline" style="margin-top:10px" onclick="toast('एडमिन पैनल बैकएंड और सुरक्षित अनुमति के बाद उपलब्ध होगा।')">एडमिन प्रवेश</button></div>
+</section>
+<footer>🌸 बेटी धन वर्षा 🌸<br>धर्म • ज्ञान • सेवा • बेटियों का सुरक्षित भविष्य<br>यह प्रारंभिक फ्रंटएंड डेमो है।</footer>
+</main>
+<nav class="bottom" aria-label="मुख्य मेनू">
+ <button class="navbtn active" data-page="home" onclick="showPage('home')"><span>🏠</span>होम</button>
+ <button class="navbtn" data-page="panchang" onclick="showPage('panchang')"><span>🗓️</span>पंचांग</button>
+ <button class="navbtn" data-page="rashifal" onclick="showPage('rashifal')"><span>♈</span>राशिफल</button>
+ <button class="navbtn" data-page="temples" onclick="showPage('temples')"><span>🛕</span>मंदिर</button>
+ <button class="navbtn" data-page="profile" onclick="showPage('profile')"><span>👤</span>खाता</button>
+</nav>
+</div>
+<div id="toast" role="status"></div>
+<script>
+const pages=['home','panchang','rashifal','kundli','palm','library','temples','donate','welfare','betis','youtube','profile'];
+function showPage(id){pages.forEach(p=>document.getElementById(p).classList.toggle('active',p===id));document.querySelectorAll('.navbtn').forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'});}
+let toastTimer;function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.style.display='none',2800)}
+const now=new Date();const dateFmt=new Intl.DateTimeFormat('hi-IN',{day:'numeric',month:'long',year:'numeric'});document.getElementById('homeDate').textContent=dateFmt.format(now);document.getElementById('todayLabel').textContent=dateFmt.format(now);document.getElementById('pDate').value=now.toISOString().slice(0,10);
+document.getElementById('pDate').addEventListener('change',e=>{document.getElementById('pDateText').textContent=e.target.value?`चुनी गई तारीख: ${e.target.value}। तिथि, नक्षत्र और मुहूर्त के लिए लाइव पंचांग डेटा आवश्यक है।`:'तारीख चुनें।'});
+const signs=[['मेष','♈'],['वृषभ','♉'],['मिथुन','♊'],['कर्क','♋'],['सिंह','♌'],['कन्या','♍'],['तुला','♎'],['वृश्चिक','♏'],['धनु','♐'],['मकर','♑'],['कुंभ','♒'],['मीन','♓']];
+let chosenSign='मेष',period='दैनिक';
+const zodiacChips=document.getElementById('zodiacChips');signs.forEach(([n,s],i)=>{const b=document.createElement('button');b.className='chip'+(!i?' active':'');b.textContent=s+' '+n;b.onclick=()=>{chosenSign=n;document.querySelectorAll('#zodiacChips .chip').forEach(x=>x.classList.remove('active'));b.classList.add('active');renderSign()};zodiacChips.appendChild(b)});
+document.querySelectorAll('[data-period]').forEach(b=>b.onclick=()=>{period=b.dataset.period;document.querySelectorAll('[data-period]').forEach(x=>x.classList.toggle('active',x===b));renderSign()});
+function renderSign(){document.getElementById('zodiacInfo').innerHTML=`<div class="icon">✨ ${chosenSign}</div><h3>${period} सामान्य संदेश</h3><p>आज अपने काम सोच-समझकर करें, परिवार से संवाद बनाए रखें और नए निर्णय लेने से पहले सही जानकारी जुटाएँ। यह सामान्य सांस्कृतिक/मनोरंजन संदेश है, व्यक्तिगत भविष्यवाणी नहीं।</p><hr><p><b>करियर:</b> धैर्य और योजना से काम करें।</p><p><b>परिवार:</b> बातचीत और सहयोग को महत्व दें।</p><p><b>धन:</b> खर्च और बचत का संतुलन रखें।</p>`}
+const books=[['श्रीमद्भगवद्गीता','ग्रंथ','📖'],['श्रीरामचरितमानस','ग्रंथ','📜'],['सुंदरकांड','पाठ','🚩'],['श्री सत्यनारायण कथा','कथा','🪔'],['दुर्गा सप्तशती','ग्रंथ','🌺'],['हनुमान चालीसा','चालीसा','🚩'],['शिव चालीसा','चालीसा','🔱'],['आरती संग्रह','स्तोत्र','🪔'],['स्तोत्र, सूत्र एवं कवच','स्तोत्र','📿'],['व्रत कथाएँ','कथा','🌼']];
+let bookCat='सभी';function drawBooks(){const q=document.getElementById('bookSearch').value.toLowerCase();const list=books.filter(b=>(bookCat==='सभी'||b[1]===bookCat)&&b[0].toLowerCase().includes(q));document.getElementById('bookList').innerHTML=list.length?list.map(b=>`<div class="listitem"><span class="icon">${b[2]}</span><div class="grow"><b>${b[0]}</b><p>${b[1]} • पाठ/ऑडियो सामग्री जोड़ी जानी है</p></div><button class="btn small light" onclick="toast('इस पाठ की अधिकृत सामग्री अभी जोड़ी नहीं गई है।')">खोलें</button></div>`).join(''):'<div class="empty">कोई सामग्री नहीं मिली।</div>'}
+function filterBooks(){drawBooks()}function filterCategory(c,el){bookCat=c;document.querySelectorAll('#library .chip').forEach(x=>x.classList.remove('active'));el.classList.add('active');drawBooks()}drawBooks();
+const temples=[['काशी विश्वनाथ','वाराणसी, उत्तर प्रदेश','🔱'],['महाकालेश्वर','उज्जैन, मध्य प्रदेश','🕉️'],['सोमनाथ','प्रभास पाटन, गुजरात','🌊'],['केदारनाथ','रुद्रप्रयाग, उत्तराखंड','🏔️'],['बद्रीनाथ','चमोली, उत्तराखंड','🏔️'],['श्री राम मंदिर','अयोध्या, उत्तर प्रदेश','🚩'],['वैष्णो देवी','कटरा, जम्मू-कश्मीर','🌺'],['तिरुपति बालाजी','तिरुपति, आंध्र प्रदेश','🙏'],['जगन्नाथ मंदिर','पुरी, ओडिशा','🛕'],['प्रयागराज संगम','प्रयागराज, उत्तर प्रदेश','🕊️']];
+function drawTemples(){const q=document.getElementById('templeSearch').value.toLowerCase();const arr=temples.filter(t=>(t[0]+' '+t[1]).toLowerCase().includes(q));document.getElementById('templeGrid').innerHTML=arr.map(t=>`<article class="card"><div class="templeimg">${t[2]}</div><h3>${t[0]}</h3><p>📍 ${t[1]}</p><button class="btn small light" style="margin-top:9px" onclick="window.open('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent('${t[0]} ${t[1]}'),'_blank')">नक्शा देखें ↗</button></article>`).join('')||'<div class="empty">कोई मंदिर नहीं मिला।</div>'}
+function filterTemples(){drawTemples()}drawTemples();
+function demoKundli(){const n=document.getElementById('kName').value.trim(),d=document.getElementById('kDob').value,t=document.getElementById('kTime').value,p=document.getElementById('kPlace').value.trim();if(!n||!d||!t||!p){toast('कृपया सभी जन्म विवरण भरें।');return}document.getElementById('kundliResult').innerHTML='<div class="notice">धन्यवाद। विवरण इस डेमो में केवल इसी स्क्रीन पर दिखाया गया है। वास्तविक जन्म कुंडली बनाने के लिए प्रमाणित पंचांग/ज्योतिष गणना सेवा जोड़ना आवश्यक है।</div>'; }
+document.getElementById('palmFile').addEventListener('change',e=>{const f=e.target.files&&e.target.files[0];if(!f)return;if(!f.type.startsWith('image/')){toast('कृपया फोटो फाइल चुनें।');return}const img=document.getElementById('palmPreview');img.src=URL.createObjectURL(f);img.classList.remove('hidden')});
+function donationInterest(){const a=Number(document.getElementById('donationAmount').value),m=document.getElementById('donationMsg');if(!a||a<1){toast('कृपया सही राशि लिखें।');return}m.textContent=`आपने ${document.getElementById('donationType').value} के लिए ₹${a} की रुचि दर्ज की है। यह केवल डेमो है; कोई भुगतान नहीं हुआ।`;toast('रुचि दर्ज हुई — भुगतान नहीं लिया गया।')}
+function calcSaving(){const m=Number(document.getElementById('monthlySave').value),y=Number(document.getElementById('saveYears').value);if(m<0||y<1){toast('कृपया सही राशि और अवधि भरें।');return}const total=m*y*12;document.getElementById('savingResult').textContent=`बिना ब्याज कुल जमा: ₹${total.toLocaleString('en-IN')} (${y} वर्षों में)। वास्तविक योजना का रिटर्न/नियम अलग हो सकते हैं।`}
+</script>
+</body>
+</html>
